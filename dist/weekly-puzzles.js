@@ -474,5 +474,100 @@ const WEEKLY_RELEASES = [
         ]
       }
     ]
+  },
+  {
+    "publishAt": "2026-12-28T10:00:00+09:00",
+    "puzzles": [
+      {
+        "id": "fir5-20261228",
+        "name": "보랏빛 전나무",
+        "size": 5,
+        "category": "자연",
+        "bg": "#e6ecd9",
+        "givens": [],
+        "rows": [
+          "..v..",
+          ".vvv.",
+          "vvvv.",
+          "vvwvv",
+          "..w.."
+        ]
+      },
+      {
+        "id": "blossom10-20261228",
+        "name": "붉은 꽃",
+        "size": 10,
+        "category": "자연",
+        "bg": "#e6ecd9",
+        "givens": [],
+        "rows": [
+          "..dddd....",
+          "..ddddd...",
+          ".ddwywdd..",
+          ".ddwywddd.",
+          ".ddddddd..",
+          "..ddddd...",
+          "....g.....",
+          "...gggg...",
+          "....g.....",
+          ".........."
+        ]
+      },
+      {
+        "id": "cupcake15-20261228",
+        "name": "금빛 컵케이크",
+        "size": 15,
+        "category": "소품",
+        "bg": "#f4e7e0",
+        "givens": [],
+        "rows": [
+          "...............",
+          ".......b.......",
+          "......yyy......",
+          ".....yyyyy.....",
+          "....yyybyyy....",
+          "...yyyyyyyyy...",
+          "..yyyyyyyyyyy..",
+          ".yyyyyyyyyyyyy.",
+          "..bbbbbbbbbbb..",
+          "...bbbbbbbbb...",
+          "....bbbbbbb....",
+          "....bbbbbbb....",
+          "....bbbbbbb....",
+          "....ybbbbb.....",
+          "..............."
+        ]
+      },
+      {
+        "id": "lantern20-20261228",
+        "name": "보랏빛 등불",
+        "size": 20,
+        "category": "소품",
+        "bg": "#f4e7e0",
+        "givens": [],
+        "rows": [
+          "....................",
+          ".......wwwwww.......",
+          ".......wwwwww.......",
+          ".....ww......ww.....",
+          ".....ww......ww.....",
+          ".....vvvvvvvvvv.....",
+          ".....vvvvvvvvvv.....",
+          "...vvvvvvvvvvvvvv...",
+          "...vvvvvvvvvvvvvv...",
+          ".....vvyyyyyyvv.....",
+          ".....vvyyyyyyvv.....",
+          ".....vvyywwyyvv.....",
+          ".....vvyywwyyvv.....",
+          ".....vvyyyyyyvv.....",
+          ".....vvyyyyyyvv.....",
+          ".....vvvvvvvvvv.....",
+          ".....vvvvvvvvvv.....",
+          ".vvvvvvvvvvvvvvvvvv.",
+          ".vvvvvvvvvvvvvvvvvv.",
+          "...................."
+        ]
+      }
+    ]
   }
 ];
