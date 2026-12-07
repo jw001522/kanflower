@@ -569,5 +569,100 @@ const WEEKLY_RELEASES = [
         ]
       }
     ]
+  },
+  {
+    "publishAt": "2027-01-04T10:00:00+09:00",
+    "puzzles": [
+      {
+        "id": "boat5-20270104",
+        "name": "갈색 돛단배",
+        "size": 5,
+        "category": "풍경",
+        "bg": "#e5eceb",
+        "givens": [],
+        "rows": [
+          "..w..",
+          ".bwb.",
+          ".bwbb",
+          ".....",
+          "bwwwb"
+        ]
+      },
+      {
+        "id": "gift10-20270104",
+        "name": "주황빛 선물 상자",
+        "size": 10,
+        "category": "소품",
+        "bg": "#f4e7e0",
+        "givens": [],
+        "rows": [
+          ".kk...kk..",
+          ".k.k.k.k..",
+          "..k.k.k...",
+          "rrrrkrrrr.",
+          "rrrrkrrrr.",
+          ".rrrkrrr..",
+          ".rrrkrrr..",
+          ".rrrkrrr..",
+          "rrrrkrrrr.",
+          ".........."
+        ]
+      },
+      {
+        "id": "cherries15-20270104",
+        "name": "초록 체리",
+        "size": 15,
+        "category": "자연",
+        "bg": "#e6ecd9",
+        "givens": [],
+        "rows": [
+          "...............",
+          "......ww.......",
+          ".....wwww......",
+          ".....wwww......",
+          ".....w..w......",
+          ".....w....w....",
+          ".....w...ww....",
+          "..gggg...ggg...",
+          "gggggg..gggggg.",
+          "gggggg..gggggg.",
+          "ggwggg..gggwgg.",
+          "gggggg...ggggg.",
+          "gggggg....gggg.",
+          "...............",
+          "..............."
+        ]
+      },
+      {
+        "id": "tent20-20270104",
+        "name": "갈색 텐트",
+        "size": 20,
+        "category": "풍경",
+        "bg": "#e5eceb",
+        "givens": [],
+        "rows": [
+          "....................",
+          "....................",
+          ".........b..........",
+          "........bbb.........",
+          ".......bbbbb........",
+          "......bbbbbbb.......",
+          "......bbbbbbb.......",
+          "......bbbbbbb.......",
+          ".....bbbbbbbbb......",
+          "....bbbbbbbbbbb.....",
+          "....bbbbbbbbbbb.....",
+          "....bbbbwwwbbbb.....",
+          "....bbbbwwwbbbb.....",
+          "..bbbbwwwwwwwbbbb...",
+          "..bbbbwwwwwwwbbbb...",
+          "..bbbb.......bbbb...",
+          "..bbbb.......bbbb...",
+          "..bbbb.......bbbbbb.",
+          "..bbbb.......bbbbbb.",
+          "...................."
+        ]
+      }
+    ]
   }
 ];
