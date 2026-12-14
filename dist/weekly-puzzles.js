@@ -664,5 +664,100 @@ const WEEKLY_RELEASES = [
         ]
       }
     ]
+  },
+  {
+    "publishAt": "2027-01-11T10:00:00+09:00",
+    "puzzles": [
+      {
+        "id": "umbrella5-20270111",
+        "name": "분홍빛 우산",
+        "size": 5,
+        "category": "소품",
+        "bg": "#f4e7e0",
+        "givens": [],
+        "rows": [
+          ".ppp.",
+          "ppkpp",
+          "ppkp.",
+          "..k..",
+          "..kk."
+        ]
+      },
+      {
+        "id": "candle10-20270111",
+        "name": "금빛 양초",
+        "size": 10,
+        "category": "소품",
+        "bg": "#f4e7e0",
+        "givens": [],
+        "rows": [
+          "....y.....",
+          "....yy....",
+          "...yby....",
+          "....b.....",
+          "..yyyyy...",
+          "..yybyy...",
+          "..yybyy...",
+          "..yyyyy...",
+          "...yyy....",
+          ".........."
+        ]
+      },
+      {
+        "id": "spade15-20270111",
+        "name": "청록색 모종삽",
+        "size": 15,
+        "category": "소품",
+        "bg": "#f4e7e0",
+        "givens": [],
+        "rows": [
+          "...............",
+          ".....kkkk......",
+          ".....k..k......",
+          ".....k..k......",
+          ".....kkkk......",
+          "......kk.......",
+          "......kk.......",
+          ".....tttt......",
+          "...tttttttt....",
+          "...tttttttt....",
+          "...tttttttt....",
+          "...tttttt......",
+          "...tttttt......",
+          ".....tttt......",
+          "..............."
+        ]
+      },
+      {
+        "id": "cup20-20270111",
+        "name": "분홍빛 찻잔",
+        "size": 20,
+        "category": "소품",
+        "bg": "#f4e7e0",
+        "givens": [],
+        "rows": [
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "....................",
+          "......ppppppppppp...",
+          "......ppppppppppp...",
+          "..kkkkppkkkkkkkpp...",
+          "..kkkkppkkkkkkkpp...",
+          "kkkk..ppppppppppp...",
+          "kkkk..ppppppppppp...",
+          "kkkk..ppppppppppp...",
+          "kkkk..ppppppppppp...",
+          "..kkkkppppppppp.....",
+          "..kkkkppppppppp.....",
+          "....kkppppppppp.....",
+          "....kkppppppppp.....",
+          "......ppppppppppp...",
+          "......ppppppppppp...",
+          "...................."
+        ]
+      }
+    ]
   }
 ];
