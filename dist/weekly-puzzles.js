@@ -759,5 +759,100 @@ const WEEKLY_RELEASES = [
         ]
       }
     ]
+  },
+  {
+    "publishAt": "2027-01-18T10:00:00+09:00",
+    "puzzles": [
+      {
+        "id": "balloon5-20270118",
+        "name": "연둣빛 풍선",
+        "size": 5,
+        "category": "소품",
+        "bg": "#f4e7e0",
+        "givens": [],
+        "rows": [
+          "..s..",
+          "sskss",
+          ".sss.",
+          "..k..",
+          "...k."
+        ]
+      },
+      {
+        "id": "house10-20270118",
+        "name": "초록 집",
+        "size": 10,
+        "category": "풍경",
+        "bg": "#e5eceb",
+        "givens": [],
+        "rows": [
+          "..g.g.....",
+          "...ggg....",
+          "..ggggg...",
+          ".ggggggg..",
+          "ggggggggg.",
+          "ggggggggg.",
+          ".gwgggwg..",
+          ".ggggggg..",
+          ".gggwggg..",
+          ".gggwggg.."
+        ]
+      },
+      {
+        "id": "jellyfish15-20270118",
+        "name": "보랏빛 해파리",
+        "size": 15,
+        "category": "동물",
+        "bg": "#e9e9de",
+        "givens": [],
+        "rows": [
+          ".....vvvv......",
+          ".....vvvv......",
+          "...vvvvvvvv....",
+          "..vvvvvvvvvv...",
+          "..vvvvvvvvvv...",
+          "vvvvvvvvwvvv...",
+          "vvvvvvvvvvvvvv.",
+          "vvvvvvvvvvvvvv.",
+          "...ww.ww.ww....",
+          "...ww.ww.ww....",
+          "...ww.ww.ww....",
+          "..www.ww.www...",
+          "......ww.......",
+          "......ww.......",
+          "..............."
+        ]
+      },
+      {
+        "id": "fir20-20270118",
+        "name": "연둣빛 전나무",
+        "size": 20,
+        "category": "자연",
+        "bg": "#e6ecd9",
+        "givens": [],
+        "rows": [
+          "....................",
+          ".........s..........",
+          "........sss.........",
+          "......sssssss.......",
+          "......sssssss.......",
+          "....sssssssssss.....",
+          "....sssssssssss.....",
+          "......sssssss.......",
+          "......sssssss.......",
+          "....sssssssssss.....",
+          "....sssssssssss.....",
+          "..sssssssssssssss...",
+          "..sssssssssssssss...",
+          "....sssssssssss.....",
+          "....sssssssssss.....",
+          "sssssssssssssssssss.",
+          "sssssssssssssssssss.",
+          "......kkkkkkk.......",
+          "......kkkkkkk.......",
+          "...................."
+        ]
+      }
+    ]
   }
 ];
